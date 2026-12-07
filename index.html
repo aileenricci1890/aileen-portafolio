@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f7f1da" />
+    <meta
+      name="description"
+      content="Portafolio creativo de Aileen: diseño gráfico, fotografía, ilustración y proyectos crossmedia."
+    />
+    <title>Aileen — Diseño gráfico &amp; crossmedia</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
+
+    <main id="contenido">
+      <section class="hero page-width" id="inicio" aria-labelledby="hero-title">
+        <div class="hero-frame">
+          <nav class="hero-nav" aria-label="Navegación principal">
+            <a class="hero-nav__link is-current" href="#inicio" aria-label="Inicio" aria-current="page" title="Inicio">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3.5 10.5 8.5-7 8.5 7v9a1 1 0 0 1-1 1h-5.2v-6.3h-4.6v6.3H4.5a1 1 0 0 1-1-1v-9Z" /></svg>
+            </a>
+            <a class="hero-nav__link" href="#sobre-mi" aria-label="Sobre mí" title="Sobre mí">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 8.8c0 4.5-8.5 10-8.5 10s-8.5-5.5-8.5-10a4.2 4.2 0 0 1 7.4-2.7l1.1 1.2 1.1-1.2a4.2 4.2 0 0 1 7.4 2.7Z" /></svg>
+            </a>
+            <a class="hero-nav__link" href="#trabajos" aria-label="Trabajos" title="Trabajos">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2a8.8 8.8 0 1 0 0 17.6h1.1a2 2 0 0 0 1.4-3.4l-.5-.5a1.2 1.2 0 0 1 .8-2h1.7a4.3 4.3 0 0 0 4.3-4.3c0-4.1-3.9-7.4-8.8-7.4Z" /><path d="M7.2 10.2h.1m3.1-3h.1m4 0h.1m3.1 3h.1" /></svg>
+            </a>
+            <a class="hero-nav__link" href="#habilidades" aria-label="Habilidades" title="Habilidades">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.8 2.2 5 5.4.5-4.1 3.6 1.2 5.3-4.7-2.8-4.7 2.8 1.2-5.3-4.1-3.6 5.4-.5 2.2-5Z" /><path d="m19.2 16.8.8 1.8 1.8.8-1.8.8-.8 1.8-.8-1.8-1.8-.8 1.8-.8.8-1.8Z" /></svg>
+            </a>
+            <a class="hero-nav__link" href="#contacto" aria-label="Contacto" title="Contacto">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="14" rx="2" /><path d="m4.5 7 7.5 5.5L19.5 7" /></svg>
+            </a>
+          </nav>
+
+          <div class="hero-copy">
+            <p class="eyebrow eyebrow--lime">Graphic designer &amp; crossmedia</p>
+            <h1 id="hero-title">Hola, soy <span>Aileen</span></h1>
+            <p class="hero-copy__lead">Diseño historias que se ven, se sienten y se recuerdan.</p>
+            <p class="hero-copy__text">
+              Transformo ideas en identidad visual, ilustración y experiencias crossmedia con personalidad propia.
+            </p>
+            <div class="hero-actions">
+              <a class="button button--berry" href="#trabajos">
+                Ver mis trabajos <span aria-hidden="true">↓</span>
+              </a>
+              <a class="button button--lime" href="#contacto">
+                Contactarme <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+
+          <aside class="hero-profile" aria-label="Presentación de Aileen">
+            <p class="eyebrow">About</p>
+            <div class="hero-profile__identity">
+              <div class="avatar-mark" aria-hidden="true">
+                <span class="avatar-mark__initial">A</span>
+                <span class="avatar-mark__frame">
+                  <img class="avatar-mark__photo" id="profilePhoto" src="assets/aileen-profile.jpg" alt="" />
+                </span>
+                <i>✦</i>
+              </div>
+              <p class="hero-profile__name"><span>Creator</span><strong>Aileen</strong></p>
+            </div>
+            <p class="hero-profile__quote">“Arte, fotografía, música y diseño con intención.”</p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="intro page-width" id="sobre-mi" aria-label="Sobre Aileen y sus especialidades">
+        <article class="about-card surface-card">
+          <p class="eyebrow">Sobre mí</p>
+          <h2>Diseño con intención, <em>no por relleno</em></h2>
+          <p>
+            Soy Aileen, diseñadora gráfica en formación. Me apasiona contar historias a través del arte, la fotografía y la música. Disfruto convertir ideas en piezas visuales claras, cuidadas y llenas de personalidad.
+          </p>
+          <a class="studio-chip" href="#contacto"><span aria-hidden="true">✦</span> Crossmedia Studio</a>
+        </article>
+
+        <article class="specialty-card" id="especialidades">
+          <div class="specialty-card__heading">
+            <h2>Especialidades</h2>
+            <span class="star-badge" aria-hidden="true">✦</span>
+          </div>
+          <ul class="chip-list" aria-label="Áreas creativas">
+            <li>Diseño gráfico</li>
+            <li>Branding</li>
+            <li>Diseño 3D</li>
+            <li>Cuadros</li>
+            <li>Crossmedia</li>
+            <li>Storytelling</li>
+          </ul>
+          <p>Disponible para proyectos de identidad, ilustración editorial y contenido visual.</p>
+        </article>
+      </section>
+
+      <section class="works page-width" id="trabajos" aria-labelledby="works-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Selected works</p>
+            <h2 id="works-title">Mis mejores trabajos</h2>
+          </div>
+          <div class="work-filters" role="group" aria-label="Filtrar proyectos por categoría">
+            <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">Todos</button>
+            <button class="filter-button" type="button" data-filter="branding" aria-pressed="false">Branding</button>
+            <button class="filter-button" type="button" data-filter="editorial" aria-pressed="false">Editorial</button>
+            <button class="filter-button" type="button" data-filter="campana" aria-pressed="false">Campaña</button>
+            <button class="filter-button" type="button" data-filter="social" aria-pressed="false">Social media</button>
+            <button class="filter-button" type="button" data-filter="ilustracion" aria-pressed="false">Ilustración</button>
+            <button class="filter-button" type="button" data-filter="animacion" aria-pressed="false">Animación</button>
+          </div>
+        </div>
+
+        <div class="project-grid" id="projectGrid">
+          <article class="project-card" data-category="branding">
+            <div class="project-card__image">
+              <img src="DSC_0437.JPG" alt="Fotografía gastronómica de panqueques con frutos rojos y jarabe" loading="lazy" />
+              <span class="project-card__number" aria-hidden="true">01</span>
+            </div>
+            <div class="project-card__body">
+              <p class="project-card__category">Branding · Foto</p>
+              <h3>FOTO &amp; GRAFÍA</h3>
+              <p class="project-card__description">Dirección de arte y fotografía gastronómica con estética vibrante y paleta cálida.</p>
+              <button class="project-link" type="button" data-project-trigger>
+                Ver proyecto <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="editorial">
+            <div class="project-card__image">
+              <img src="cuadro1.jpeg" alt="Ilustración editorial de una figura dejando de fumar" loading="lazy" />
+              <span class="project-card__number" aria-hidden="true">02</span>
+            </div>
+            <div class="project-card__body">
+              <p class="project-card__category">Editorial</p>
+              <h3>NO &amp; SMOKING</h3>
+              <p class="project-card__description">Ilustración conceptual y diseño editorial para una revista independiente de cultura visual.</p>
+              <button class="project-link" type="button" data-project-trigger>
+                Ver proyecto <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="campana">
+            <div class="project-card__image">
+              <img src="cuadro2.jpeg" alt="Afiche ilustrado sobre el impacto del cigarrillo en la juventud" loading="lazy" />
+              <span class="project-card__number" aria-hidden="true">03</span>
+            </div>
+            <div class="project-card__body">
+              <p class="project-card__category">Campaña digital</p>
+              <h3>SLOW MOTION</h3>
+              <p class="project-card__description">Serie de pósters e ilustración narrativa para una campaña de concientización juvenil.</p>
+              <button class="project-link" type="button" data-project-trigger>
+                Ver proyecto <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="social">
+            <div class="project-card__image project-card__image--social">
+              <img src="assets/dale-play-post.png" alt="Pieza gráfica amarilla y negra para el podcast Dale Play" loading="lazy" />
+              <span class="project-card__number" aria-hidden="true">04</span>
+            </div>
+            <div class="project-card__body">
+              <p class="project-card__category">Social media · Podcast</p>
+              <h3>DALE PLAY</h3>
+              <p class="project-card__description">Piezas gráficas con una identidad cálida y cercana para invitar a compartir nuevas perspectivas.</p>
+              <button class="project-link" type="button" data-project-trigger>
+                Ver proyecto <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="branding">
+            <div class="project-card__image project-card__image--mockup">
+              <img src="assets/intacto-mockup.png" alt="Presentación visual y empaque de la marca inTacto, sellos personalizados" loading="lazy" />
+              <span class="project-card__number" aria-hidden="true">05</span>
+            </div>
+            <div class="project-card__body">
+              <p class="project-card__category">Branding · Packaging</p>
+              <h3>inTACTO</h3>
+              <p class="project-card__description">Propuesta de identidad y empaque para una marca de sellos personalizados.</p>
+              <button class="project-link" type="button" data-project-trigger>
+                Ver proyecto <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="ilustracion">
+            <div class="project-card__image project-card__image--character">
+              <img src="assets/guajojo-character.png" alt="Ilustración de un personaje inspirado en la leyenda boliviana del Guajojó" loading="lazy" />
+              <span class="project-card__number" aria-hidden="true">06</span>
+            </div>
+            <div class="project-card__body">
+              <p class="project-card__category">Ilustración · Personaje</p>
+              <h3>LEYENDA DEL GUAJOJÓ</h3>
+              <p class="project-card__description">Desarrollo visual de un personaje inspirado en una leyenda boliviana.</p>
+              <button class="project-link" type="button" data-project-trigger>
+                Ver proyecto <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="animacion">
+            <div class="project-card__image project-card__image--animation">
+              <img src="assets/character-walk.gif" alt="Animación de un personaje verde caminando" loading="lazy" />
+              <span class="project-card__number" aria-hidden="true">07</span>
+              <span class="project-card__motion" aria-hidden="true">en movimiento</span>
+            </div>
+            <div class="project-card__body">
+              <p class="project-card__category">Animación 2D · Ciclo</p>
+              <h3>CAMINATA DE PERSONAJE</h3>
+              <p class="project-card__description">Prueba de movimiento para darle ritmo y personalidad a un personaje.</p>
+              <button class="project-link" type="button" data-project-trigger>
+                Ver proyecto <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="animacion">
+            <div class="project-card__image project-card__image--animation">
+              <img src="assets/active-deformation.gif" alt="Animación de un personaje azul de un solo ojo en distintas poses" loading="lazy" />
+              <span class="project-card__number" aria-hidden="true">08</span>
+              <span class="project-card__motion" aria-hidden="true">en movimiento</span>
+            </div>
+            <div class="project-card__body">
+              <p class="project-card__category">Animación 2D · Deformación</p>
+              <h3>DEFORMACIÓN ACTIVA</h3>
+              <p class="project-card__description">Exploración de movimiento que transforma una forma en un personaje expresivo.</p>
+              <button class="project-link" type="button" data-project-trigger>
+                Ver proyecto <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="ilustracion">
+            <div class="project-card__image project-card__image--character">
+              <img src="assets/daughter-of-cacique.png" alt="Ilustración a color de la hija del cacique, un personaje de leyenda" loading="lazy" />
+              <span class="project-card__number" aria-hidden="true">09</span>
+            </div>
+            <div class="project-card__body">
+              <p class="project-card__category">Ilustración · Personaje</p>
+              <h3>HIJA DEL CACIQUE</h3>
+              <p class="project-card__description">Diseño de personaje de leyenda con formas simples, expresión cálida y una paleta de color natural.</p>
+              <button class="project-link" type="button" data-project-trigger>
+                Ver proyecto <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="skills page-width" id="habilidades" aria-labelledby="skills-title">
+        <div class="skills-panel">
+          <p class="eyebrow eyebrow--lime">Habilidades</p>
+          <h2 id="skills-title">Herramientas que dan forma a mis ideas</h2>
+          <ul class="tool-grid" aria-label="Programas y tecnologías">
+            <li class="tool-card">
+              <span class="tool-card__icon tool-card__icon--ps" aria-hidden="true">Ps</span>
+              <span class="tool-card__name">Photoshop</span>
+            </li>
+            <li class="tool-card">
+              <span class="tool-card__icon tool-card__icon--ai" aria-hidden="true">Ai</span>
+              <span class="tool-card__name">Illustrator</span>
+            </li>
+            <li class="tool-card">
+              <span class="tool-card__icon tool-card__icon--id" aria-hidden="true">Id</span>
+              <span class="tool-card__name">InDesign</span>
+            </li>
+            <li class="tool-card">
+              <span class="tool-card__icon tool-card__icon--blender" aria-hidden="true">Bl</span>
+              <span class="tool-card__name">Blender</span>
+            </li>
+            <li class="tool-card">
+              <span class="tool-card__icon tool-card__icon--html" aria-hidden="true">5</span>
+              <span class="tool-card__name">HTML</span>
+            </li>
+            <li class="tool-card">
+              <span class="tool-card__icon tool-card__icon--css" aria-hidden="true">3</span>
+              <span class="tool-card__name">CSS</span>
+            </li>
+            <li class="tool-card">
+              <span class="tool-card__icon tool-card__icon--js" aria-hidden="true">JS</span>
+              <span class="tool-card__name">JavaScript</span>
+            </li>
+          </ul>
+          <ul class="skill-list" aria-label="Especialidades creativas">
+            <li>Branding</li>
+            <li>Packaging</li>
+            <li>Social media</li>
+            <li>Ilustración</li>
+            <li>Animación 2D</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="featured-site page-width" aria-labelledby="overtime-title">
+        <div class="featured-site__panel">
+          <div class="featured-site__copy">
+            <p class="eyebrow">Proyecto web destacado</p>
+            <h2 id="overtime-title">OVERTIME <span>Pizza, lista para recoger.</span></h2>
+            <p>Una página para la pizzería OVERTIME enfocada en pickup y pedidos.</p>
+            <div class="featured-site__tags" aria-label="Funciones del sitio">
+              <span>Pickup</span>
+              <span>Pedidos</span>
+            </div>
+            <a class="button button--berry" href="https://overtimepagof.netlify.app/" target="_blank" rel="noopener noreferrer">
+              Visitar página <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+          <div class="featured-site__visual" aria-hidden="true">
+            <div class="featured-site__pizza"></div>
+            <span class="featured-site__stamp">OVERTIME · PICKUP</span>
+            <span class="featured-site__sparkle">✦</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact page-width" id="contacto" aria-labelledby="contact-title">
+        <div class="contact-panel">
+          <p class="eyebrow eyebrow--lime">Contacto</p>
+          <h2 id="contact-title">Creemos algo <span>juntos</span></h2>
+          <p>¿Tienes un proyecto en mente? Me encantaría escuchar tu idea.</p>
+          <a class="button button--paper" href="#contacto-redes">Vamos a conversar <span aria-hidden="true">↗</span></a>
+          <div class="social-row" id="contacto-redes" aria-label="Canales de contacto">
+            <a class="social-mark" href="https://wa.me/59170770545" target="_blank" rel="noopener noreferrer" aria-label="Escribir por WhatsApp al +591 70770545">
+              <span class="social-mark__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M20 11.7a8 8 0 0 1-11.8 7l-4.2 1.1 1.1-4.1A8 8 0 1 1 20 11.7Z" /><path d="M9 8.4c.2-.4.4-.4.7-.4h.4c.2 0 .3.1.4.4l.6 1.4c.1.2.1.4-.1.6l-.5.6c-.1.1-.2.3 0 .5.4.8 1.1 1.5 1.9 1.9.2.1.4.1.5-.1l.6-.7c.2-.2.3-.2.6-.1l1.4.7c.2.1.4.2.4.4 0 .3-.2 1.1-.7 1.4-.5.4-1.1.5-1.7.3-1-.2-2.2-.8-3.4-1.9-1-1-1.7-2.2-1.9-3.1-.2-.8 0-1.4.3-1.9Z" /></svg>
+              </span>
+              <span class="social-mark__text"><small>WhatsApp</small><strong>+591 70770545</strong></span>
+            </a>
+            <a class="social-mark" href="https://www.instagram.com/ricci_aileen/?hl=es" target="_blank" rel="noopener noreferrer" aria-label="Ver Instagram de Aileen, ricci_aileen">
+              <span class="social-mark__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><rect x="3.3" y="3.3" width="17.4" height="17.4" rx="5" /><circle cx="12" cy="12" r="4" /><path d="M17.6 6.5h.01" /></svg>
+              </span>
+              <span class="social-mark__text"><small>Instagram</small><strong>@ricci_aileen</strong></span>
+            </a>
+            <a class="social-mark" href="mailto:ricciaileen1@gmail.com" aria-label="Enviar correo a ricciaileen1@gmail.com">
+              <span class="social-mark__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m4 7 8 6 8-6" /></svg>
+              </span>
+              <span class="social-mark__text"><small>Correo</small><strong>ricciaileen1@gmail.com</strong></span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer page-width">
+      <p>Aileen <span aria-hidden="true">✦</span> Diseño gráfico &amp; crossmedia</p>
+      <p>© <span id="currentYear">2026</span> · Hecho con intención.</p>
+    </footer>
+
+    <dialog class="project-dialog" id="projectDialog" aria-labelledby="dialogTitle">
+      <button class="project-dialog__close" type="button" data-dialog-close aria-label="Cerrar proyecto">×</button>
+      <img class="project-dialog__image" id="dialogImage" src="" alt="" />
+      <div class="project-dialog__body">
+        <p class="project-card__category" id="dialogCategory"></p>
+        <h2 id="dialogTitle"></h2>
+        <p id="dialogDescription"></p>
+      </div>
+    </dialog>
+
+    <script src="script.js"></script>
+  </body>
+</html>
